@@ -1,6 +1,6 @@
 # Before the Delay: Airline Flight Delay Prediction
 
-ISA 414/514 | Miami University | Dr. Rayna Xu
+ISA 414 | Miami University | Dr. Rayna Xu
 
 ## Business problem
 Predict whether a completed domestic flight departing Chicago O'Hare (ORD) will arrive at least 15 minutes late, using scheduled flight attributes and historical forecasts with a nominal 24-hour lead. Compare a historical-rate baseline, logistic regression and random forest, with and without weather features.
